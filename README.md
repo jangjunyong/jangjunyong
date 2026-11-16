@@ -5,9 +5,9 @@
 ## 진행 중
 
 - [papers-26-2-a](https://github.com/jangjunyong/papers-26-2-a): 차트 CNN을 한국 주식에 적용하는 연구 (숭실대 금융학회 PAPERS)
-- [OnDevice](https://github.com/hee4040/OnDevice): ThinkingViT의 계산량을 줄이는 선택적 토큰 갱신 (온디바이스 AI 수업, 팀)
-- [smart-doorbell](https://github.com/yunho04/smart-doorbell): 방문자를 감지하고 위험도를 분석하는 스마트 도어벨 (클라우드 AIoT 수업, 팀)
-- 서가 추천 앱: 서가 사진에서 책등을 읽어 취향 순으로 책을 추천 (자연어처리 수업, 팀)
+- [OnDevice](https://github.com/hee4040/OnDevice): ThinkingViT의 계산량을 줄이는 선택적 토큰 갱신 (온디바이스 AI, 팀)
+- [smart-doorbell](https://github.com/yunho04/smart-doorbell): 방문자를 감지하고 위험도를 분석하는 스마트 도어벨 (클라우드 AIoT, 팀)
+- 서가 추천 앱: 서가 사진에서 책등을 읽어 취향 순으로 책을 추천 (자연어처리, 팀)
 
 ## 프로젝트
 
