@@ -12,11 +12,11 @@
 ## 프로젝트
 
 - [agent-teams](https://github.com/jangjunyong/agent-teams): Claude Code용 멀티 에이전트 팀 플러그인 (개인)
-- [shelf-depth-refinement](https://github.com/jangjunyong/shelf-depth-refinement): 선반 깊이 추정을 RANSAC 평면 피팅으로 보정 (컴퓨터 비전 수업, 2026)
-- [mambair-scratch](https://github.com/jangjunyong/mambair-scratch): 스마트폰 렌즈 스크래치 복원 모델 (딥러닝 수업, 2026)
-- [FlatSSU](https://github.com/jangjunyong/FlatSSU): 숭실대 안에서 덜 걷는 경로를 찾는 지도 웹앱 (고급프로그래밍 수업, 2025)
+- [shelf-depth-refinement](https://github.com/jangjunyong/shelf-depth-refinement): 선반 깊이 추정을 RANSAC 평면 피팅으로 보정 (컴퓨터 비전, 2026)
+- [mambair-scratch](https://github.com/jangjunyong/mambair-scratch): 스마트폰 렌즈 스크래치 복원 모델 (딥러닝, 2026)
+- [FlatSSU](https://github.com/jangjunyong/FlatSSU): 숭실대 안에서 덜 걷는 경로를 찾는 지도 웹앱 (고급프로그래밍, 2025)
 - [SSUbway_2022](https://github.com/jangjunyong/SSUbway_2022): 지하철 지연 정보 안드로이드 앱 (2022)
-- [opensource_class_practice_2](https://github.com/jangjunyong/opensource_class_practice_2): 오픈소스 수업 실습 (2022)
+- [opensource_class_practice_2](https://github.com/jangjunyong/opensource_class_practice_2): 오픈소스 실습 (2022)
 
 ## 데이터 분석
 
