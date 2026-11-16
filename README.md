@@ -11,21 +11,21 @@
 
 ## 프로젝트
 
-- [agent-teams](https://github.com/jangjunyong/agent-teams): Claude Code용 멀티 에이전트 팀 플러그인 (개인)
+- [opensource_class_practice_2](https://github.com/jangjunyong/opensource_class_practice_2): 오픈소스 실습 (2022)
+- [SSUbway_2022](https://github.com/jangjunyong/SSUbway_2022): 지하철 지연 정보 안드로이드 앱 (2022)
+- [FlatSSU](https://github.com/jangjunyong/FlatSSU): 숭실대 안에서 덜 걷는 경로를 찾는 지도 웹앱 (고급프로그래밍, 2025)
 - [shelf-depth-refinement](https://github.com/jangjunyong/shelf-depth-refinement): 선반 깊이 추정을 RANSAC 평면 피팅으로 보정 (컴퓨터 비전, 2026)
 - [mambair-scratch](https://github.com/jangjunyong/mambair-scratch): 스마트폰 렌즈 스크래치 복원 모델 (딥러닝, 2026)
-- [FlatSSU](https://github.com/jangjunyong/FlatSSU): 숭실대 안에서 덜 걷는 경로를 찾는 지도 웹앱 (고급프로그래밍, 2025)
-- [SSUbway_2022](https://github.com/jangjunyong/SSUbway_2022): 지하철 지연 정보 안드로이드 앱 (2022)
-- [opensource_class_practice_2](https://github.com/jangjunyong/opensource_class_practice_2): 오픈소스 실습 (2022)
+- [agent-teams](https://github.com/jangjunyong/agent-teams): Claude Code용 멀티 에이전트 팀 플러그인 (개인, 2026)
 
 ## 데이터 분석
 
 [data-analysis](https://github.com/jangjunyong/data-analysis)
 
-| 프로젝트 | 대회 | 결과 |
-|---|---|---|
-| 모기 대발생 예측 | 2025 공공데이터 활용 아이디어 경진대회 | 최우수상 |
-| 꿀꿀곱창 매출 분석 | 소상공인 매출증대 프로젝트 | 중간 우수팀 |
-| 폭염 우선관리지역 도출 | LH COMPAS | 본선 진출 |
-| 프레스 유압펌프 이상 탐지 | 제6회 K-인공지능 제조데이터 분석 경진대회 | |
-| 바이오 모달리티 트렌드 분석 | SSU 데이터톤 2025 | 수료 |
+| 시기 | 프로젝트 | 대회 | 결과 |
+|---|---|---|---|
+| 2025.12~2026.01 | 모기 대발생 예측 | 2025 공공데이터 활용 아이디어 경진대회 (숭실대학교 공학교육혁신센터) | 최우수상 |
+| 2025.12~2026.02 | 바이오 모달리티 트렌드 분석 | SSU 데이터톤 2025 (숭실대학교 지식정보처) | 수료 |
+| 2026.07~08 | 폭염 우선관리지역 도출 | LH 한국토지주택공사 공모전 「폭염 대응 우선관리지역 도출을 통한 더위회피 보행 동선 및 스마트 폭염대응 방안 제안」 | 본선 진출 |
+| 2026.08~10 | 꿀꿀곱창 매출 분석 | 2026년도 AI·빅데이터 기반 소상공인 매출 증대 프로젝트 (서울시·서울AI재단·서울신용보증재단) | 중간 우수팀 |
+| 2026.10 | 프레스 유압펌프 이상 탐지 | 제6회 K-인공지능 제조데이터 분석 경진대회 | |
